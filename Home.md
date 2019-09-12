@@ -4,7 +4,7 @@ Kit is a collection of post install scripts for a minimal Fedora 30 server envir
 
 Each script is tested on a Fedora 30 server before being added. 
 
-Package Installers
+Package Installers ( so far )  
  - httpd
  - php
  - composer
