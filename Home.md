@@ -34,6 +34,8 @@ Generators
  - vhost .conf
  - host file
  - firewalld
+ - bashrc ( aliases, bash history, powerline etc ) 
+ - vimrc
 
 Vim color scheme installer  
  - photon
