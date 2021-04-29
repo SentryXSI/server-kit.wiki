@@ -1,6 +1,7 @@
 Welcome to the server kit wiki!
 
 Server Kit is a collection of post install scripts for building a minimal Fedora Server environment.  
+Post install tasks include creating directories, setting file / directory permissions, SELinux contexts.
 
 Each script is tested on a Fedora Server instance before it's included. 
 
