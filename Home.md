@@ -1,25 +1,32 @@
-Welcome to the kit wiki!
+Welcome to the server kit wiki!
 
-Kit is a collection of post install scripts for a minimal Fedora 30 server environment.  
+Server Kit is a collection of post install scripts for building a minimal Fedora Server environment.  
 
-Each script is tested on a Fedora 30 server before being added. 
+Each script is tested on a Fedora Server instance before it's included. 
 
-Package Installers ( so far )  
+Package Installers :
+
  - httpd
  - php
  - composer
- - phalcon  
- - phalcon dev tools
  - mysql
  - redis
  - node
  - yarn
  - cockpit
  - patternfly
+
+PHP Frameworks  
+
+ - phalcon  
+ - phalcon dev tools
  - laravel
- - october
- - codeigniter
- - anchorcms
+ - codeigniter 4
+
+PHP Content Management Systems  
+
+ - october cms / winter cms
+ - anchorcms ?
 
 Generators
  - kickstart
@@ -27,7 +34,8 @@ Generators
  - host file
  - firewalld
 
-Vim color scheme installer
+Vim color scheme installer  
+ - photon
 
 More later..
 
