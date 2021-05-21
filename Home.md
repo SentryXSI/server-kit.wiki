@@ -32,7 +32,7 @@ PHP Content Management Systems
 Generators
  - kickstart
  - vhost .conf
- - host file
+ - hosts file ( /etc/hosts )   
  - firewalld
  - bashrc ( aliases, bash history, powerline etc ) 
  - vimrc
